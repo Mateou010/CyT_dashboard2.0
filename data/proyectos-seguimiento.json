@@ -566,5 +566,29 @@
     "updates": [
       "618bb4b08b9a99d9e06d975c6a67695c02afc3c1"
     ]
+  },
+  {
+    "expediente": "5929-D-2026",
+    "tipo": "LEY",
+    "sumario": "PROGRAMA INICIATIVA ARGENTINA PARA EL FOMENTO DEL DESARROLLO PRODUCTIVO INDUSTRIAL DE USO INTENSIVO DE LA CIENCIA Y TECNOLOGIA. CREACION.",
+    "fecha": "30/10/2026",
+    "autores": [
+      {
+        "nombre": "YEZA, MARTIN",
+        "distrito": "BUENOS AIRES",
+        "bloque": "PRO"
+      }
+    ],
+    "giro": [
+      "INDUSTRIA (Primera Competencia)",
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+      "COMUNICACIONES E INFORMATICA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "pdf_url": "https://rest.hcdn.gob.ar/web/proyectos/295746/adjuntos/108654",
+    "resumen": "PROGRAMA INICIATIVA ARGENTINA PARA EL FOMENTO DEL DESARROLLO PRODUCTIVO INDUSTRIAL DE USO INTENSIVO DE LA CIENCIA Y TECNOLOGIA. CREACION.",
+    "url": "https://www.diputados.gov.ar/comisiones/permanentes/ccytecnologia/proyecto.html?exp=5929-D-2026",
+    "tramite_hash": "07e2cf4fa7763119ea5ab13842008e31007b02b3",
+    "updates": []
   }
 ]
