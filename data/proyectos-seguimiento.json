@@ -590,5 +590,28 @@
     "url": "https://www.diputados.gov.ar/comisiones/permanentes/ccytecnologia/proyecto.html?exp=5929-D-2026",
     "tramite_hash": "07e2cf4fa7763119ea5ab13842008e31007b02b3",
     "updates": []
+  },
+  {
+    "expediente": "5953-D-2026",
+    "tipo": "LEY",
+    "sumario": "ESTABLECESE EL REGIMEN DE INTELIGENCIA ARTIFICIAL Y SISTEMAS ALGORITMICOS EN EL SECTOR PUBLICO NACIONAL.",
+    "fecha": "02/11/2026",
+    "autores": [
+      {
+        "nombre": "PAGANO, MARCELA MARINA",
+        "distrito": "BUENOS AIRES",
+        "bloque": "COHERENCIA"
+      }
+    ],
+    "giro": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA (Primera Competencia)",
+      "DERECHOS HUMANOS Y GARANTIAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "pdf_url": "https://rest.hcdn.gob.ar/web/proyectos/295778/adjuntos/108670",
+    "resumen": "ESTABLECESE EL REGIMEN DE INTELIGENCIA ARTIFICIAL Y SISTEMAS ALGORITMICOS EN EL SECTOR PUBLICO NACIONAL.",
+    "url": "https://www.diputados.gov.ar/comisiones/permanentes/ccytecnologia/proyecto.html?exp=5953-D-2026",
+    "tramite_hash": "99bed1aaaa57907d9d18c2c780228d749d0815d1",
+    "updates": []
   }
 ]
